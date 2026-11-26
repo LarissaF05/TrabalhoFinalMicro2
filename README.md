@@ -91,13 +91,13 @@ A versão Bluetooth utiliza `BluetoothSerial.h` para comunicação por **Bluetoo
 O dispositivo é anunciado com o nome:
 
 ```cpp
-#define BT_DEVICE_NAME "Irrigacao Bonsai"
+#define BT_DEVICE_NAME "Irrigacao Feliz"
 ```
 
 Para utilizar:
 
 1. Carregue `codigo_bluetooth_comentado.ino` em um ESP32 compatível.
-2. Faça o pareamento com **Irrigacao Bonsai** em um dispositivo e aplicativo terminal compatíveis com Bluetooth Clássico SPP.
+2. Faça o pareamento com **Irrigacao Feliz** em um dispositivo e aplicativo terminal compatíveis com Bluetooth Clássico SPP.
 3. No terminal, configure o envio dos comandos com **quebra de linha (`\n`)**.
 4. Envie os comandos abaixo para controlar o sistema.
 
