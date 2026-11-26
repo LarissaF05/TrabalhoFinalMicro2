@@ -20,7 +20,7 @@ O código considera os seguintes componentes:
 - ESP32 com suporte aos recursos utilizados;
 - sensor analógico de umidade do solo;
 - LED e resistor de 240 Ω;
-- módulo relé e transistor NPN (com resistor de base de 1 kΩ) para acionamento;
+- módulo relé e transistor NPN (com resistor de base de 1 kΩ e resistor de 10 KΩ como pulldown) para acionamento;
 - bomba d'água e fonte de alimentação adequada.
 
 | Elemento | Pino do ESP32 | Função |
